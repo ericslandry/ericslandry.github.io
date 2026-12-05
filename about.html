@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Eric S. Landry</title>
+  <meta name="description" content="About Eric S. Landry — AI enablement, core architecture, engineering leadership, and how I approach building systems and teams." />
+  <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b111b" media="(prefers-color-scheme: dark)" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Eric S. Landry — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M9 16.5V10.5A1.5 1.5 0 0 1 10.5 9H16.5" stroke="currentColor" stroke-opacity="0.5" stroke-width="2.3" stroke-linecap="round"/>
+            <path d="M27 19.5V25.5A1.5 1.5 0 0 1 25.5 27H19.5" stroke="currentColor" stroke-opacity="0.5" stroke-width="2.3" stroke-linecap="round"/>
+            <circle cx="11" cy="25" r="2.2" fill="currentColor"/>
+            <g class="mark-vector">
+              <path d="M12.7 23.3L24.5 11.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M20.5 11H25V15.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-name">Eric S. Landry</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="blog/index.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://docs.google.com/document/d/1Ea5YqnnX3bxPyS_bxFPTuiUFTphpBJxpbfNMRF16CBY/edit?tab=t.0#heading=h.31o7fvgwe6ze" target="_blank" rel="noopener noreferrer">
+          Resume
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6l-12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="blog/index.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://docs.google.com/document/d/1Ea5YqnnX3bxPyS_bxFPTuiUFTphpBJxpbfNMRF16CBY/edit?tab=t.0#heading=h.31o7fvgwe6ze" target="_blank" rel="noopener noreferrer">
+          Resume
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container">
+        <p class="section-kicker">About</p>
+        <h1 class="page-title">Transforming complexity into clarity and action.</h1>
+        <p class="page-lead">
+          Software engineer, architect, and leader—focused on practical AI enablement, resilient systems, and teams that own what they build.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-grid">
+        <div class="about-story reveal">
+          <p>
+            Hi, I’m <strong>Eric</strong>. Over the years I’ve worn the hats of software engineer, architect, and engineering leader—most often in environments where reliability, security, and clarity actually matter.
+          </p>
+          <p>
+            Lately, my favorite work sits at the intersection of <strong>AI enablement and core architecture</strong>: helping engineering organizations move AI agents past toy demos and into real engineering tasks like build triage, dependency maintenance, and turning institutional standards into guidance agents can actually follow.
+          </p>
+          <p>
+            Outside of work, I’m based in Gatineau, QC, fueled by good coffee, always reading something new, tinkering with small weekend pet projects, and busy dad’ing a few girls.
+          </p>
+          <p>
+            Looking for the formal career timeline? Check out my
+            <a href="https://docs.google.com/document/d/1Ea5YqnnX3bxPyS_bxFPTuiUFTphpBJxpbfNMRF16CBY/edit?tab=t.0#heading=h.31o7fvgwe6ze" target="_blank" rel="noopener noreferrer">resume</a>
+            or connect on
+            <a href="https://www.linkedin.com/in/ericslandry/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+          </p>
+        </div>
+
+        <aside class="about-card reveal" aria-label="Quick facts">
+          <h2>Snapshot</h2>
+          <ul class="about-facts">
+            <li>
+              <span class="fact-label">Based in</span>
+              <span class="fact-value">Gatineau, QC</span>
+            </li>
+            <li>
+              <span class="fact-label">Sweet spot</span>
+              <span class="fact-value">AI Enablement &amp; Core Architecture</span>
+            </li>
+            <li>
+              <span class="fact-label">Also into</span>
+              <span class="fact-value">Compliance as code, hardened pipelines, mentoring</span>
+            </li>
+            <li>
+              <span class="fact-label">Off the clock</span>
+              <span class="fact-value">Coffee, books, pet projects, family</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Focus Pillars -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">What I Work On</p>
+          <h2 class="section-title">Hands-on architecture paired with lasting team capability.</h2>
+        </div>
+
+        <div class="pillar-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+                <path d="M9 9h6v6H9z"></path>
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"></path>
+              </svg>
+            </div>
+            <h3>AI Enablement &amp; Agent Workflows</h3>
+            <p>
+              Putting AI agents to work on recurring engineering friction—with scoped permissions, sensible model selection, and versioned prompts and skills rooted in real standards.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Security &amp; Compliance as Code</h3>
+            <p>
+              Treating policies, release assurance, hardened containers, and deployment boundaries like real engineering artifacts—especially for regulated and disconnected environments.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Engineering Leadership &amp; Adoption</h3>
+            <p>
+              Building hands-on onboarding labs, communities of practice, and shared accountability models so engineers grow confident and carry initiatives forward on their own.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Operating Principles -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">How I Work</p>
+          <h2 class="section-title">A few principles I keep coming back to.</h2>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-item reveal">
+            <span class="principle-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Real engineering tasks over demos</h3>
+              <p>
+                Tools earn durable adoption when they remove recurring toil—build triage, upkeep, research—while keeping engineers clearly responsible for review and judgment.
+              </p>
+            </div>
+          </article>
+
+          <article class="principle-item reveal">
+            <span class="principle-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Standards both people and agents can use</h3>
+              <p>
+                Static policies buried in wikis go stale quickly. Versioning engineering and compliance standards into structured references, prompts, and skills brings guidance into daily work.
+              </p>
+            </div>
+          </article>
+
+          <article class="principle-item reveal">
+            <span class="principle-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Clear guardrails accelerate delivery</h3>
+              <p>
+                Scoped identities, clear data-handling rules, hardened pipelines, and compliance as code remove uncertainty—letting teams move faster with confidence.
+              </p>
+            </div>
+          </article>
+
+          <article class="principle-item reveal">
+            <span class="principle-num" aria-hidden="true">04</span>
+            <div>
+              <h3>Build teams that carry the work forward</h3>
+              <p>
+                Architecture only sticks when people own it. Pairing hands-on implementation with labs, communities of practice, and mentorship builds capability that lasts.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Eric S. Landry · Gatineau, QC</p>
+      <div class="footer-socials" aria-label="Social links">
+        <a class="footer-icon" href="https://www.linkedin.com/in/ericslandry/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <a class="footer-icon" href="https://github.com/ericslandry" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <a class="footer-icon" href="https://x.com/ericlandry" target="_blank" rel="noopener noreferrer" aria-label="X" title="X (@ericlandry)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a class="footer-icon" href="mailto:eric.s.landry@gmail.com" aria-label="Email" title="eric.s.landry@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A New Home for Pet Projects — Eric S. Landry</title>
+  <meta name="description" content="Why I rebuilt ericslandry.github.io as a multi-page static site with a dedicated space for pet projects and build logs." />
+  <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b111b" media="(prefers-color-scheme: dark)" />
+
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Eric S. Landry — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M9 16.5V10.5A1.5 1.5 0 0 1 10.5 9H16.5" stroke="currentColor" stroke-opacity="0.5" stroke-width="2.3" stroke-linecap="round"/>
+            <path d="M27 19.5V25.5A1.5 1.5 0 0 1 25.5 27H19.5" stroke="currentColor" stroke-opacity="0.5" stroke-width="2.3" stroke-linecap="round"/>
+            <circle cx="11" cy="25" r="2.2" fill="currentColor"/>
+            <g class="mark-vector">
+              <path d="M12.7 23.3L24.5 11.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M20.5 11H25V15.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-name">Eric S. Landry</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="index.html" aria-current="page">Blog</a>
+        <a href="../contact.html">Contact</a>
+        <a href="https://docs.google.com/document/d/1Ea5YqnnX3bxPyS_bxFPTuiUFTphpBJxpbfNMRF16CBY/edit?tab=t.0#heading=h.31o7fvgwe6ze" target="_blank" rel="noopener noreferrer">
+          Resume
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6l-12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="index.html" aria-current="page">Blog</a>
+        <a href="../contact.html">Contact</a>
+        <a href="https://docs.google.com/document/d/1Ea5YqnnX3bxPyS_bxFPTuiUFTphpBJxpbfNMRF16CBY/edit?tab=t.0#heading=h.31o7fvgwe6ze" target="_blank" rel="noopener noreferrer">
+          Resume
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <article class="article-shell">
+          <a class="back-link" href="index.html">&larr; Back to all posts</a>
+
+          <header class="article-header">
+            <div class="post-meta">
+              <span class="post-badge">Pet Projects</span>
+              <time datetime="2026-12-04">Dec 4, 2026</time>
+              <span>2 min read</span>
+            </div>
+            <h1>A New Home for Pet Projects</h1>
+            <p class="article-subtitle">
+              Replacing a dusty single-page template with a clean, multi-page home for work highlights and weekend experiments.
+            </p>
+          </header>
+
+          <div class="prose">
+            <p>
+              For a long time, this site was a single template page with a placeholder "Scribbles" section that never quite turned into anything. As my day-to-day work shifted deeper into AI enablement, production agent workflows, and engineering leadership, the old site stopped reflecting what I actually spend my time building.
+            </p>
+
+            <h2>What I plan to share here</h2>
+            <p>
+              The best way to stay sharp in architecture and AI enablement is to keep building small, opinionated things yourself. Going forward, I’ll use this blog to document pet projects—especially the ones that start as a weekend itch:
+            </p>
+            <ul>
+              <li><strong>Agent workflow prototypes:</strong> small automations, evaluation harnesses, and skills tested against real repos and messy edge cases.</li>
+              <li><strong>Small utilities:</strong> focused tools built to scratch a personal or household itch without dragging in a massive framework.</li>
+              <li><strong>Post-mortems &amp; notes:</strong> what worked, what felt over-engineered, and what I’d do differently next time.</li>
+            </ul>
+
+            <blockquote>
+              <p>Keep the publishing loop tiny: plain HTML, one shared stylesheet, zero build steps, and push straight to GitHub Pages.</p>
+            </blockquote>
+
+            <h2>How new posts work</h2>
+            <p>
+              Every post lives as a standalone file under <code>blog/</code> alongside a card in <code>blog/index.html</code>. No static site generator dependencies to rot between posts—just write, commit, and ship.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Eric S. Landry · Gatineau, QC</p>
+      <div class="footer-socials" aria-label="Social links">
+        <a class="footer-icon" href="https://www.linkedin.com/in/ericslandry/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <a class="footer-icon" href="https://github.com/ericslandry" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <a class="footer-icon" href="https://x.com/ericlandry" target="_blank" rel="noopener noreferrer" aria-label="X" title="X (@ericlandry)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a class="footer-icon" href="mailto:eric.s.landry@gmail.com" aria-label="Email" title="eric.s.landry@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
