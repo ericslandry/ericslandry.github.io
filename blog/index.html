@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Blog — Eric S. Landry</title>
-  <meta name="description" content="Pet projects, weekend builds, and engineering notes by Eric S. Landry." />
+  <title>Blog | Eric S. Landry</title>
+  <meta name="description" content="Side projects, build logs, and engineering notes by Eric S. Landry." />
   <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0b111b" media="(prefers-color-scheme: dark)" />
 
@@ -31,7 +31,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="Eric S. Landry — Home">
+      <a class="brand" href="../index.html" aria-label="Eric S. Landry, Home">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 36 36" fill="none">
             <path d="M9 16.5V10.5A1.5 1.5 0 0 1 10.5 9H16.5" stroke="currentColor" stroke-opacity="0.5" stroke-width="2.3" stroke-linecap="round"/>
@@ -97,56 +97,30 @@
     <section class="page-header">
       <div class="hero-backdrop" aria-hidden="true"></div>
       <div class="container">
-        <p class="section-kicker">Blog &amp; Pet Projects</p>
+        <p class="section-kicker">Blog</p>
         <h1 class="page-title">Build logs, side projects, and notes.</h1>
         <p class="page-lead">
-          A home for the small tools, AI agent prototypes, and side experiments I build outside of day-to-day work—what worked, what broke, and what I learned.
+          A home for the small tools, AI agent prototypes, and side experiments I build outside of day-to-day work: what worked, what broke, and what I learned.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="filter-bar reveal" role="tablist" aria-label="Filter blog posts">
-          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
-            All
-          </button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="pet-projects">
-            Pet Projects
-          </button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="ai-agents">
-            AI &amp; Agents
-          </button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="notes">
-            Notes
-          </button>
-        </div>
-
-        <!-- Add new posts by duplicating a .post-card below and creating blog/<slug>.html -->
+        <!-- Add new posts by adding a .post-card below and creating blog/<slug>.html -->
         <div class="post-list">
-          <article class="post-card reveal" data-category="pet-projects notes">
+          <article class="post-card post-card-wide reveal" data-category="projects ai-agents">
             <div class="post-meta">
-              <span class="post-badge">Pet Projects</span>
-              <time datetime="2026-12-04">Dec 4, 2026</time>
-              <span>2 min read</span>
+              <span class="post-badge">Projects</span>
+              <span class="post-badge">AI &amp; Agents</span>
+              <time datetime="2026-12-05">Dec 5, 2026</time>
+              <span>4 min read</span>
             </div>
-            <h3><a href="a-home-for-pet-projects.html">A New Home for Pet Projects</a></h3>
+            <h3><a href="contextarium.html">Contextarium: A Living Planetarium for Your AI Sessions</a></h3>
             <p>
-              Why I retired the old single-page template and carved out a lightweight, zero-build corner of the web to write up side builds, agent experiments, and small tools.
+              AI coding sessions are great at generating architecture diagrams, trade-off tables, and debugging steps, but almost all of that insight vanishes into linear scrollback a few turns later. I built Contextarium as a local-first spatial canvas that sits beside chat across VS Code, Open VSX IDEs, CLI agents, and GitHub Copilot. It renders real interactive HTML, SVG, and JavaScript panels with semantic zoom, streams live pull request and CLI data with zero LLM calls, and keeps the human firmly in control of the camera.
             </p>
-            <a class="post-read-link" href="a-home-for-pet-projects.html">Read post &rarr;</a>
-          </article>
-
-          <article class="post-card post-card-placeholder reveal" data-category="pet-projects ai-agents">
-            <div class="post-meta">
-              <span class="post-badge">Up Next</span>
-              <span>Workshop</span>
-            </div>
-            <h3>Next pet project write-up</h3>
-            <p>
-              Space reserved for upcoming build logs—small utilities, agent workflow experiments, and side hacks. Check GitHub in the meantime for work in progress.
-            </p>
-            <a class="post-read-link" href="https://github.com/ericslandry" target="_blank" rel="noopener noreferrer">Browse GitHub &rarr;</a>
+            <a class="post-read-link" href="contextarium.html">Read post &rarr;</a>
           </article>
         </div>
       </div>

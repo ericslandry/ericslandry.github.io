@@ -3,10 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>A New Home for Pet Projects — Eric S. Landry</title>
-  <meta name="description" content="Why I rebuilt ericslandry.github.io as a multi-page static site with a dedicated space for pet projects and build logs." />
+  <title>Contextarium: A Living Planetarium for Your AI Sessions | Eric S. Landry</title>
+  <meta name="description" content="Why I built Contextarium, a local-first spatial canvas that sits beside AI coding chat so diagrams, comparisons, and live PR data stay in sight instead of disappearing into scrollback." />
   <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0b111b" media="(prefers-color-scheme: dark)" />
+
+  <meta property="og:title" content="Contextarium: A Living Planetarium for Your AI Sessions" />
+  <meta property="og:description" content="A zoomable spatial canvas that sits beside AI chat across VS Code, Open VSX IDEs, CLI agents, and GitHub Copilot." />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://ericslandry.github.io/contextarium/docs/social-preview.jpg" />
 
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
 
@@ -31,7 +36,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="Eric S. Landry — Home">
+      <a class="brand" href="../index.html" aria-label="Eric S. Landry, Home">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 36 36" fill="none">
             <path d="M9 16.5V10.5A1.5 1.5 0 0 1 10.5 9H16.5" stroke="currentColor" stroke-opacity="0.5" stroke-width="2.3" stroke-linecap="round"/>
@@ -97,43 +102,80 @@
     <section class="section">
       <div class="container">
         <article class="article-shell">
-          <a class="back-link" href="index.html">&larr; Back to all posts</a>
+          <a class="back-link" href="index.html">&larr; Back to Blog</a>
 
           <header class="article-header">
             <div class="post-meta">
-              <span class="post-badge">Pet Projects</span>
-              <time datetime="2026-12-04">Dec 4, 2026</time>
-              <span>2 min read</span>
+              <span class="post-badge">Projects</span>
+              <span class="post-badge">AI &amp; Agents</span>
+              <time datetime="2026-12-05">Dec 5, 2026</time>
+              <span>4 min read</span>
             </div>
-            <h1>A New Home for Pet Projects</h1>
+            <h1>Contextarium: A Living Planetarium for Your AI Sessions</h1>
             <p class="article-subtitle">
-              Replacing a dusty single-page template with a clean, multi-page home for work highlights and weekend experiments.
+              A zoomable, local-first spatial canvas that sits beside your AI chat so diagrams, trade-offs, and live engineering signals stay in sight instead of disappearing into scrollback.
             </p>
+            <div class="article-actions">
+              <a class="btn btn-primary" href="https://ericslandry.github.io/contextarium/docs/explainer.html" target="_blank" rel="noopener noreferrer">
+                Try live explainer
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/ericslandry/contextarium" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+              </a>
+            </div>
           </header>
 
           <div class="prose">
+            <h2>The problem with linear scrollback</h2>
             <p>
-              For a long time, this site was a single template page with a placeholder "Scribbles" section that never quite turned into anything. As my day-to-day work shifted deeper into AI enablement, production agent workflows, and engineering leadership, the old site stopped reflecting what I actually spend my time building.
+              AI coding sessions are great at generating answers, architecture diagrams, trade-off tables, and debugging steps. The trouble is that almost all of that understanding vanishes into a single vertical chat thread. Five turns later, the system diagram is three screens up, the pull request check summary is stale, and comparing two designs means scrolling back and forth through walls of markdown.
+            </p>
+            <p>
+              That friction had been nagging at me for a while. When I saw Intuition Machine’s <a href="https://intuitionmachine.com/explainers/Who%20Holds%20the%20Loop/index.html" target="_blank" rel="noopener noreferrer">Who Holds the Loop</a> explainer UX, the alternative clicked immediately: give the coding session a living spatial companion right beside chat, where context accumulates in place instead of scrolling away.
             </p>
 
-            <h2>What I plan to share here</h2>
+            <figure>
+              <img src="https://ericslandry.github.io/contextarium/docs/preview-copilot.jpg" alt="Contextarium running live beside chat with interactive panels and /cx skills" loading="lazy" />
+              <figcaption>Contextarium running side by side with chat, keeping interactive architecture panels and workflows mounted in view.</figcaption>
+            </figure>
+
+            <h2>What Contextarium does differently</h2>
             <p>
-              The best way to stay sharp in architecture and AI enablement is to keep building small, opinionated things yourself. Going forward, I’ll use this blog to document pet projects—especially the ones that start as a weekend itch:
+              <a href="https://github.com/ericslandry/contextarium" target="_blank" rel="noopener noreferrer">Contextarium</a> is not trying to be another cloud whiteboard or manual drawing tool. Your coding agent and deterministic local watchers author the workspace while you explore, pin, zoom, and steer. A few core design choices shape how it feels to use:
             </p>
             <ul>
-              <li><strong>Agent workflow prototypes:</strong> small automations, evaluation harnesses, and skills tested against real repos and messy edge cases.</li>
-              <li><strong>Small utilities:</strong> focused tools built to scratch a personal or household itch without dragging in a massive framework.</li>
-              <li><strong>Post-mortems &amp; notes:</strong> what worked, what felt over-engineered, and what I’d do differently next time.</li>
+              <li><strong>The human always holds the camera.</strong> Manual pan, zoom, quick-jump (<code>/</code> or <code>Ctrl+K</code>), pinning, and Story Beat stepping always win over automatic camera moves. When something updates off-screen, it announces itself politely instead of yanking your viewport.</li>
+              <li><strong>Real HTML, SVG, and JavaScript panels.</strong> Instead of static screenshots or copy-pasted Mermaid charts that rot immediately, panels can include interactive sliders, tabbed toolkits, cross-panel linked brushing, guided Story Beats, and multiscale semantic zoom where nested panels crossfade from clean silhouettes to full architectural detail as you zoom in.</li>
+              <li><strong>Zero AI calls when deterministic tools are faster.</strong> Live pull request dashboards (<code>/cx-pr</code>), local CLI watchers (<code>/cx-bridge</code>), named board snapshots saved under <code>~/.contextarium/boards/</code>, and offline playable HTML explainers with synced neural voiceover all run deterministically with zero LLM calls at runtime.</li>
+              <li><strong>Local-first trust boundaries.</strong> Everything runs on loopback (<code>127.0.0.1</code>). The canvas renderer never dispatches native host operations, and external CLI bridges are opt-in and token-gated.</li>
+            </ul>
+
+            <h2>One canvas, every IDE and CLI</h2>
+            <p>
+              One thing I cared about early on was avoiding lock-in to a single editor or assistant. Contextarium shares one underlying spatial engine and workspace format across:
+            </p>
+            <ul>
+              <li><strong>Visual Studio Code</strong> via a Marketplace extension with <code>@contextarium</code> Copilot Chat commands and Agent Mode tools.</li>
+              <li><strong>Open VSX IDEs</strong> including Antigravity, Cursor, Windsurf, and VSCodium via stdio MCP.</li>
+              <li><strong>CLI agents and terminal scripts</strong> including Claude Code, Codex, Gemini CLI, Copilot CLI, and standalone zero-AI watchers.</li>
+              <li><strong>GitHub Copilot app</strong> via a native Canvas plugin with <code>/cx*</code> skills.</li>
             </ul>
 
             <blockquote>
-              <p>Keep the publishing loop tiny: plain HTML, one shared stylesheet, zero build steps, and push straight to GitHub Pages.</p>
+              <p>Keep the mental map mounted beside chat, let the human keep the camera, and never burn an LLM call when a deterministic local script can stream the truth faster.</p>
             </blockquote>
 
-            <h2>How new posts work</h2>
+            <h2>Explore it in your browser</h2>
             <p>
-              Every post lives as a standalone file under <code>blog/</code> alongside a card in <code>blog/index.html</code>. No static site generator dependencies to rot between posts—just write, commit, and ship.
+              You do not need to install anything to get a feel for the spatial UX. Both interactive explainers run straight in the browser with pan, zoom, quick-jump, and synced voiceover:
             </p>
+            <ul>
+              <li><a href="https://ericslandry.github.io/contextarium/docs/explainer.html" target="_blank" rel="noopener noreferrer">Contextarium interactive self-explainer</a></li>
+              <li><a href="https://ericslandry.github.io/contextarium/examples/contextarium-explainer-narrated.html" target="_blank" rel="noopener noreferrer">One Canvas, Every IDE narrated walkthrough</a></li>
+              <li><a href="https://github.com/ericslandry/contextarium" target="_blank" rel="noopener noreferrer">Source code, install guides, and docs on GitHub</a></li>
+            </ul>
           </div>
         </article>
       </div>

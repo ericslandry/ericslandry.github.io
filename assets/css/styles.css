@@ -1,12 +1,12 @@
 /* ==========================================================================
-   Eric S. Landry — Personal Site Stylesheet
+   Eric S. Landry | Personal Site Stylesheet
    ========================================================================== */
 
 :root {
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* Light Palette — Editorial Alabaster & Coastal Slate-Teal */
+  /* Light Palette: Editorial Alabaster & Coastal Slate-Teal */
   --bg: #fafaf8;
   --bg-alt: #f2f4f6;
   --surface: #ffffff;
@@ -957,6 +957,14 @@ h1, h2, h3, h4, p, ul, ol {
   gap: 1.35rem;
 }
 
+.post-card-wide {
+  grid-column: 1 / -1;
+}
+
+.post-card-wide p {
+  max-width: 78ch;
+}
+
 .post-card {
   display: flex;
   flex-direction: column;
@@ -1139,6 +1147,30 @@ h1, h2, h3, h4, p, ul, ol {
   text-underline-offset: 3px;
 }
 
+.article-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.35rem;
+}
+
+.prose figure {
+  margin: 1.85rem 0;
+}
+
+.prose figure img {
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.prose figcaption {
+  margin-top: 0.65rem;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
 /* ==========================================================================
    Contact Page & Social Grid
    ========================================================================== */
@@ -1184,28 +1216,23 @@ h1, h2, h3, h4, p, ul, ol {
 }
 
 .social-card-body {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
   flex: 1;
 }
 
-.social-card-label {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--ink-muted);
-  margin-bottom: 0.2rem;
-}
-
 .social-card-title {
+  display: block;
   font-size: 1.06rem;
   font-weight: 700;
   color: var(--ink);
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.35rem;
   word-break: break-word;
 }
 
 .social-card-desc {
+  display: block;
   font-size: 0.88rem;
   color: var(--ink-secondary);
   margin-bottom: 0;
